@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "chapitre": 3,
+  "equipe": "E07",
+  "membre": "TIOZANG NOTSA CHANTAL CARELLE",
+  "date_utc": "2026-11-30T03:22:38+00:00",
+  "parametres": {
+    "timeout_s": 2,
+    "delai_serveur_s": 3,
+    "montant": 4000
+  },
+  "parametres_chapitre": {
+    "echecs_avant_succes": 3,
+    "seuil_disjoncteur": 3,
+    "messages": 2
+  },
+  "mesures": {
+    "duree_consommation_s": 6.24,
+    "latence_publication_ms_moy": 2.024
+  },
+  "resultats": {
+    "redistribution_ok": true,
+    "idempotence_consommateur_ok": true,
+    "doublon_sans_idempotence_ok": true,
+    "reessais_ok": true,
+    "reessais_abandon_ok": true,
+    "disjoncteur_ouvre_ok": true,
+    "disjoncteur_rapide_ok": true,
+    "disjoncteur_reprise_ok": true
+  },
+  "git": {
+    "commits": "22",
+    "auteur": "carellle"
+  },
+  "environnement": {
+    "python": "3.14.2",
+    "systeme": "Linux",
+    "hote": "2a53209b57"
+  },
+  "empreinte": "75eba2cb8edd9439cbbf613b7084a79b820823e8987280aec3811944a4e81606"
+}

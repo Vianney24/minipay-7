@@ -19,7 +19,7 @@ def mesurer(nom, f):
         except Exception: ko += 1
     print("%-28s succès %3d  échecs %3d  durée %.2f s" % (nom, ok, ko, time.perf_counter() - t))
 
-dj = Disjoncteur(seuil=3, delai=2)
+dj = Disjoncteur(seuil=10, delai=5)
 mesurer("naïf", appel)
 mesurer("réessais (4 essais)", lambda: reessayer(appel, essais=4, base=0.05, plafond=0.3))
 mesurer("réessais + disjoncteur", lambda: reessayer(lambda: dj.appeler(appel), essais=4, base=0.05, plafond=0.3))
