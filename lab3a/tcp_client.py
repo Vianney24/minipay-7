@@ -19,7 +19,9 @@ def une_connexion():
 def n_connexions():
     t = time.perf_counter()
     for i in range(N):
+        time.sleep(0.09)
         with socket.create_connection(("127.0.0.1", port), timeout=2) as s, s.makefile("rw", encoding="utf-8") as f:
+            time.sleep(0.09)
             f.write(json.dumps({"id": i, "montant": 10}) + "\n"); f.flush()
             f.readline()
     return (time.perf_counter() - t) * 1000

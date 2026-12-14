@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "chapitre": 3,
+  "equipe": "E07",
+  "membre": "ATANGANA DANIEL RALPH",
+  "date_utc": "2026-12-14T16:23:50+00:00",
+  "parametres": {
+    "timeout_s": 2,
+    "delai_serveur_s": 3,
+    "montant": 4000
+  },
+  "parametres_chapitre": {
+    "echecs_avant_succes": 3,
+    "seuil_disjoncteur": 3,
+    "messages": 2
+  },
+  "mesures": {
+    "duree_consommation_s": 6.2,
+    "latence_publication_ms_moy": 2.718
+  },
+  "resultats": {
+    "redistribution_ok": true,
+    "idempotence_consommateur_ok": true,
+    "doublon_sans_idempotence_ok": true,
+    "reessais_ok": true,
+    "reessais_abandon_ok": true,
+    "disjoncteur_ouvre_ok": true,
+    "disjoncteur_rapide_ok": true,
+    "disjoncteur_reprise_ok": true
+  },
+  "git": {
+    "commits": "23",
+    "auteur": "ralphd12"
+  },
+  "environnement": {
+    "python": "3.14.2",
+    "systeme": "Linux",
+    "hote": "eddbf9c926"
+  },
+  "empreinte": "b46d32cff8a828326b5ac9f2c7eb4bfcd158232b75de12dac014dfc1e0d07d1a"
+}
